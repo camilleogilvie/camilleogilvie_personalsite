@@ -3,44 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Camille Ogilvie</title>
+  <title>Camille Ogilvie — Graphic Design</title>
 
   <link rel="icon" href="assets/clo-logo.svg" type="image/svg+xml">
 
-  <style>
-    :root {
-      /* From Figma "home page" (1:2): logo node is 164 x 77.176.
-         The exported SVG is 171.235 x 84.412 — the extra is the stroke
-         bleeding symmetrically past the node bounds. */
-      --logo-width: 171.235px;
-    }
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,401,600&display=swap">
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      height: 100%;
-    }
-
-    body {
-      margin: 0;
-      background: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .logo {
-      display: block;
-      width: var(--logo-width);
-      height: auto;
-      max-width: calc(100vw - 2rem);
-    }
-  </style>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <img class="logo" src="assets/clo-logo.svg" alt="CLO" width="171" height="84">
+  <div class="site">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <h1 class="brand">
+          Camille Ogilvie,
+          <span class="brand-italic">Graphic Design</span>
+        </h1>
+
+        <nav class="project-nav" aria-label="Projects">
+          <a class="project-nav-item" href="#project-1">Project 1 - Branding</a>
+          <a class="project-nav-item" href="#project-2">Project 2 - Branding</a>
+        </nav>
+      </div>
+
+      <div class="clock" aria-live="off">
+        <p class="clock-time" id="clock-time"></p>
+        <p class="clock-date" id="clock-date"></p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="work" id="work" aria-label="Projects">
+        <article class="project" id="project-1">
+          <h2>Project 1 - Branding</h2>
+          <div class="project-media">
+            <div class="project-image" role="img" aria-label="Project 1 cover image placeholder"></div>
+            <div class="swatches" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="project-2">
+          <h2>Project 2 - Branding</h2>
+          <div class="project-media">
+            <div class="project-image" role="img" aria-label="Project 2 cover image placeholder"></div>
+            <div class="swatches" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <p>For professional inquiries, project collaborations, or any questions regarding my graphic design work, contact me directly.</p>
+        <p>
+          <strong>Email:</strong> camilleogilvie7@gmail.com<br>
+          <strong>LinkedIn:</strong> Camille Ogilvie
+        </p>
+      </section>
+
+      <section class="about" id="about">
+        <h2>About Me</h2>
+        <div class="about-body">
+          <img class="headshot" src="assets/headshot.jpg" alt="Camille Ogilvie">
+          <p>is a graphic designer from Los Angeles, CA. Her family taught her to appreciate fine arts, cinema, and music. Thoughts of askew typography and disappointing logos plague her mind, and she has always loved the design experience of metro systems and airports. She is receiving her BFA in Graphic Design at Brigham Young University, graduating in April 2027.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/script.js"></script>
 </body>
 </html>
