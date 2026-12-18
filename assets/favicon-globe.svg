@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="globe-clip">
+      <circle cx="32" cy="32" r="30"/>
+    </clipPath>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#217dff"/>
+  <g clip-path="url(#globe-clip)" fill="none" stroke="#ffffff" stroke-width="2">
+    <ellipse cx="32" cy="32" rx="30" ry="30"/>
+    <ellipse cx="32" cy="32" rx="12" ry="30"/>
+    <ellipse cx="32" cy="32" rx="21" ry="30"/>
+    <line x1="2" y1="32" x2="62" y2="32"/>
+    <line x1="4.5" y1="18" x2="59.5" y2="18"/>
+    <line x1="4.5" y1="46" x2="59.5" y2="46"/>
+  </g>
+</svg>
