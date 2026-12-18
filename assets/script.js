@@ -30,4 +30,20 @@
       link.classList.add("active");
     });
   });
+
+  document.querySelectorAll(".project-media").forEach(function (media) {
+    var hero = media.querySelector(".project-image");
+    if (!hero || hero.tagName !== "IMG") return;
+
+    media.querySelectorAll(".thumbs img").forEach(function (thumb) {
+      thumb.addEventListener("click", function () {
+        var heroSrc = hero.src;
+        var heroAlt = hero.alt;
+        hero.src = thumb.src;
+        hero.alt = thumb.alt;
+        thumb.src = heroSrc;
+        thumb.alt = heroAlt;
+      });
+    });
+  });
 })();
